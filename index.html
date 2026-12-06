@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <link rel="manifest" href="manifest.json">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0f172a">
+  <title>AMViewer - オークファン高額セット本ビューア (ASIN不要)</title>
+  <link rel="stylesheet" href="static/css/style.css?v=20261206">
+</head>
+<body>
+
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Header -->
+  <header class="app-header">
+    <div class="header-top">
+      <div class="brand">
+        <div class="brand-logo">A</div>
+        <div>
+          <span class="brand-title">AMViewer</span>
+          <span id="header-count-badge" class="badge-count">0 件</span>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="btn-reload-latest" class="header-action-btn" type="button" title="最新データを再読込">
+          🔄 最新
+        </button>
+        <button id="btn-export-bookmarks" class="header-action-btn" type="button" title="候補をCSV保存">
+          💾 候補保存
+        </button>
+      </div>
+    </div>
+
+    <!-- Genre Pill Tabs -->
+    <div class="tabs-scroll">
+      <nav class="pill-tabs" id="genre-tabs" role="tablist" aria-label="ジャンル選択">
+        <button type="button" class="pill-btn active" data-genre="all">すべて <span class="pill-badge" id="badge-genre-all">0</span></button>
+        <button type="button" class="pill-btn" data-genre="コミック">コミック <span class="pill-badge" id="badge-genre-comic">0</span></button>
+        <button type="button" class="pill-btn" data-genre="ラノベ">ラノベ <span class="pill-badge" id="badge-genre-ln">0</span></button>
+      </nav>
+    </div>
+
+    <!-- Quick Priority Filter Pills -->
+    <div class="tabs-scroll">
+      <div class="pill-tabs" id="priority-tabs" role="group" aria-label="条件絞り込み">
+        <button type="button" class="sub-pill-btn active" data-filter="all">すべて</button>
+        <button type="button" class="sub-pill-btn" data-filter="profit220">💰 220円黒字</button>
+        <button type="button" class="sub-pill-btn" data-filter="turnover">🔥 高回転</button>
+        <button type="button" class="sub-pill-btn" data-filter="highprice">💎 5,000円以上</button>
+      </div>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="search-bar">
+      <div class="search-input-wrapper">
+        <input type="text" id="search-input" class="search-input" placeholder="作品名・ラベル・サイズで検索..." autocomplete="off">
+        <button id="search-clear-btn" class="search-clear-btn" type="button" aria-label="クリア">✕</button>
+      </div>
+    </div>
+
+    <!-- Label Filter & Sort -->
+    <div class="filter-row">
+      <select id="label-filter" class="select-filter" aria-label="ラベル絞り込み">
+        <option value="">すべてのラベル</option>
+      </select>
+
+      <select id="sort-select" class="select-filter" aria-label="並び替え">
+        <option value="median_price_desc" selected>成約中央値 (高い順) ★高額</option>
+        <option value="profit_220_desc">220円仕入利益 (高い順)</option>
+        <option value="profit_132_desc">132円仕入利益 (高い順)</option>
+        <option value="price_per_vol_desc">1冊単価 (高い順)</option>
+        <option value="sales_count_desc">販売件数 (多い順)</option>
+        <option value="avg_days_asc">平均売却日数 (早い順)</option>
+        <option value="total_volumes_asc">総巻数 (少ない順)</option>
+      </select>
+    </div>
+
+    <div id="meta-bar" class="meta-bar">データ読込待機中...</div>
+  </header>
+
+  <!-- Main Card Stream -->
+  <main class="main-content">
+    <section id="card-list" class="card-list" aria-live="polite"></section>
+  </main>
+
+  <!-- Bottom Floating Action Bar -->
+  <nav class="bottom-nav">
+    <button id="nav-active" class="nav-item active" type="button">
+      <span class="nav-icon">📋</span>
+      <span>表示中</span>
+      <span id="active-badge" class="nav-badge">0</span>
+    </button>
+    <button id="nav-starred" class="nav-item" type="button">
+      <span class="nav-icon">⭐</span>
+      <span>仕入候補</span>
+      <span id="starred-badge" class="nav-badge">0</span>
+    </button>
+    <button id="nav-hidden" class="nav-item" type="button">
+      <span class="nav-icon">🗑️</span>
+      <span>除外済み</span>
+      <span id="hidden-badge" class="nav-badge">0</span>
+    </button>
+    <button id="nav-upload" class="nav-item" type="button">
+      <span class="nav-icon">📤</span>
+      <span>CSV取込</span>
+    </button>
+  </nav>
+
+  <!-- CSV Import Modal -->
+  <div id="upload-modal" class="modal-overlay" hidden>
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <h2>CSVファイル取込</h2>
+        <button id="btn-close-modal" class="modal-close" type="button">✕</button>
+      </div>
+      <p class="modal-desc">
+        <code>aucfan_summary_*.csv</code>（ASIN不要・UTF-8 / Shift-JIS 両対応）を選択すると端末内に取り込みます。<br>
+        除外済み・仕入候補の記憶はそのまま維持されます。
+      </p>
+      <label class="file-drop-zone" for="csv-file-input">
+        <span class="drop-icon">📄</span>
+        <span>タップして aucfan_summary CSV を選択</span>
+        <input id="csv-file-input" type="file" accept=".csv,.tsv,text/csv,text/plain" hidden>
+      </label>
+    </div>
+  </div>
+
+  <script src="data/latest.js?v=20261206"></script>
+  <script src="static/js/app.js?v=20261206"></script>
+</body>
+</html>

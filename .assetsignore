@@ -1,0 +1,6 @@
+.git
+.gitignore
+.assetsignore
+wrangler.jsonc
+serve_amviewer.bat
+setup_git_deploy.bat

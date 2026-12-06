@@ -1,0 +1,10 @@
+{
+  "name": "AMViewer - Aucfan Mobile Viewer",
+  "short_name": "AMViewer",
+  "description": "オークファン（メルカリ高額セット本相場）スマホ閲覧用ダッシュボード",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait"
+}
