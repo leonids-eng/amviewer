@@ -1,4 +1,4 @@
-const CACHE_NAME = "amviewer-v2";
+const CACHE_NAME = "amviewer-v3";
 const ASSETS = [
   "./",
   "./index.html",

@@ -10,6 +10,7 @@
     items: [],
     generatedAt: "",
     sourceLabel: "",
+    daysWindow: 90,
     viewMode: "active", // active | starred | hidden
     genre: "all",
     priorityFilter: "all", // all | profit220 | turnover | highprice
@@ -167,19 +168,20 @@
       const genre = pickCol(rec, ["ジャンル", "genre"]) || "コミック";
       const label = pickCol(rec, ["ラベル名", "ラベル", "label"]) || genre;
       const totalVolumes = parseNum(pickCol(rec, ["総巻数", "全巻数", "巻数", "total_volumes"])) ?? 0;
-      const shippingSize = pickCol(rec, ["想定配送サイズ", "配送サイズ", "サイズ", "shipping_size"]);
+      const shippingSize = pickCol(rec, ["想定配送サイズ", "配送サイズ", "サイズ", "shipping_size"]) || (totalVolumes <= 0 ? "要巻数確認" : "");
       const shippingFee = parseNum(pickCol(rec, ["想定送料", "送料", "shipping_fee"])) ?? 0;
-      const salesCount = parseNum(pickCol(rec, ["販売件数(30日)", "販売件数", "成約件数", "sales_count"])) ?? 0;
+      const salesCount = parseNum(pickCol(rec, ["販売件数(90日)", "販売件数(30日)", "販売件数(全期間)", "販売件数", "成約件数", "sales_count"])) ?? 0;
       const medianPrice = parseNum(pickCol(rec, ["成約価格中央値", "メルカリ想定売価", "中央値", "価格", "median_price"])) ?? 0;
       const pricePerVolRaw = parseNum(pickCol(rec, ["1冊あたり売価", "1冊単価", "price_per_vol"]));
       const pricePerVol = pricePerVolRaw !== null
         ? pricePerVolRaw
-        : (totalVolumes > 0 && medianPrice > 0 ? Math.round((medianPrice / totalVolumes) * 10) / 10 : 0);
+        : (totalVolumes > 0 && medianPrice > 0 ? Math.round((medianPrice / totalVolumes) * 10) / 10 : null);
       const minDays = parseNum(pickCol(rec, ["最短売却日数", "min_days"]));
       const avgDays = parseNum(pickCol(rec, ["平均売却日数", "avg_days"]));
       const profit132 = parseNum(pickCol(rec, ["132円仕入利益", "profit_at_132"]));
       const profit220 = parseNum(pickCol(rec, ["220円仕入利益", "profit_at_220"]));
       const reason = pickCol(rec, ["優先判定", "優先フラグ", "相場根拠・仕入れ注意点", "priority_reason"]);
+      const needsVolumeCheck = totalVolumes <= 0 || reason.includes("要巻数確認");
       return {
         priority_reason: reason,
         title,
@@ -197,16 +199,18 @@
         profit_at_220: profit220,
         is_high_turnover: reason.includes("高回転") || (salesCount >= 2 && avgDays !== null && avgDays <= 7),
         is_profitable: profit132 !== null && profit132 > 0,
+        needs_volume_check: needsVolumeCheck,
       };
     }).filter((it) => it.title !== "");
   }
 
-  function setDataset(items, generatedAt, sourceLabel) {
+  function setDataset(items, generatedAt, sourceLabel, daysWindow = 90) {
     state.items = items;
     state.generatedAt = generatedAt;
     state.sourceLabel = sourceLabel;
+    state.daysWindow = Number.isFinite(Number(daysWindow)) ? Number(daysWindow) : 90;
     localStorage.setItem(STORAGE_ITEMS_KEY, JSON.stringify(items));
-    localStorage.setItem(STORAGE_META_KEY, JSON.stringify({ generatedAt, sourceLabel }));
+    localStorage.setItem(STORAGE_META_KEY, JSON.stringify({ generatedAt, sourceLabel, daysWindow: state.daysWindow }));
     rebuildLabelDropdown();
     render();
   }
@@ -219,7 +223,7 @@
         if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
         const data = await resp.json();
         const items = Array.isArray(data.items) ? data.items : [];
-        setDataset(items, data.generated_at || "", "latest.json");
+        setDataset(items, data.generated_at || "", "latest.json", data.days_window ?? 90);
         if (!silent) showToast(`最新データを読み込みました (${items.length}件)`);
         return;
       } catch {
@@ -230,7 +234,7 @@
     // 2. file:// 直接起動またはオフライン時: 同梱の data/latest.js を優先読み込み
     const embedded = window.AMVIEWER_LATEST_DATA;
     if (embedded && Array.isArray(embedded.items) && embedded.items.length > 0) {
-      setDataset(embedded.items, embedded.generated_at || "", "latest.js (同梱)");
+      setDataset(embedded.items, embedded.generated_at || "", "latest.js (同梱)", embedded.days_window ?? 90);
       if (!silent) showToast(`同梱データを読み込みました (${embedded.items.length}件)`);
       return;
     }
@@ -247,6 +251,7 @@
       state.items = cached;
       state.generatedAt = meta.generatedAt || "";
       state.sourceLabel = `${meta.sourceLabel || "端末キャッシュ"} (オフライン)`;
+      state.daysWindow = Number.isFinite(Number(meta.daysWindow)) ? Number(meta.daysWindow) : 90;
       rebuildLabelDropdown();
       render();
     } else {
@@ -327,7 +332,11 @@
         arr.sort((a, b) => numAsc(a, b, "avg_days"));
         break;
       case "total_volumes_asc":
-        arr.sort((a, b) => numAsc(a, b, "total_volumes"));
+        arr.sort((a, b) => {
+          const av = a.total_volumes > 0 ? a.total_volumes : 9999999;
+          const bv = b.total_volumes > 0 ? b.total_volumes : 9999999;
+          return av - bv;
+        });
         break;
       case "median_price_desc":
       default:
@@ -384,24 +393,38 @@
       return;
     }
 
+    const periodLabel = state.daysWindow > 0 ? `${state.daysWindow}日` : "全期間";
+
     els.cardList.innerHTML = filtered.map((it) => {
       const k = itemKey(it);
       const isStarred = state.starredKeys.has(k);
       const isHidden = state.hiddenKeys.has(k);
+      const isVolUnknown = !it.total_volumes || it.total_volumes <= 0 || Boolean(it.needs_volume_check);
       const mercariUrl = `https://jp.mercari.com/search?keyword=${encodeURIComponent(it.title + " 全巻")}&status=sold_out%7Ctrading`;
       const daysText = it.min_days !== null && it.avg_days !== null
         ? `最短${it.min_days}日 / 平均${it.avg_days}日`
         : "日数不明";
-      const p220Class = (it.profit_at_220 ?? -1) > 0 ? "positive" : "negative";
-      const p132Class = (it.profit_at_132 ?? -1) > 0 ? "positive" : "negative";
+      const p220Class = isVolUnknown || it.profit_at_220 === null ? "muted" : (it.profit_at_220 > 0 ? "positive" : "negative");
+      const p132Class = isVolUnknown || it.profit_at_132 === null ? "muted" : (it.profit_at_132 > 0 ? "positive" : "negative");
+      const metaTagText = isVolUnknown
+        ? "巻数不明 / 要巻数確認"
+        : `全${it.total_volumes}巻 / ${it.shipping_size}`;
+      const unitPriceText = isVolUnknown || it.price_per_vol === null
+        ? "要巻数確認"
+        : fmtYen(it.price_per_vol);
+      const profitHtml = isVolUnknown || (it.profit_at_220 === null && it.profit_at_132 === null)
+        ? `<span class="metric-value muted">要巻数確認 <small>(-)</small></span>`
+        : `<span class="metric-value ${p220Class}">
+                ${fmtSignedYen(it.profit_at_220)} <small class="${p132Class}">(${fmtSignedYen(it.profit_at_132)})</small>
+              </span>`;
 
       return `
         <article class="item-card ${isStarred ? "is-starred" : ""}" data-key="${escapeHtml(k)}">
           <div class="card-badges">
-            ${it.profit_at_220 > 0 ? `<span class="tag tag-profit">220円黒字</span>` : (it.is_profitable ? `<span class="tag tag-profit">132円黒字</span>` : "")}
+            ${isVolUnknown ? `<span class="tag tag-warn">⚠️ 要巻数確認</span>` : (it.profit_at_220 > 0 ? `<span class="tag tag-profit">220円黒字</span>` : (it.is_profitable ? `<span class="tag tag-profit">132円黒字</span>` : ""))}
             ${it.is_high_turnover ? `<span class="tag tag-turnover">🔥 高回転</span>` : ""}
             <span class="tag tag-label">${escapeHtml(it.label)}</span>
-            <span class="tag tag-meta">全${escapeHtml(it.total_volumes)}巻 / ${escapeHtml(it.shipping_size)}</span>
+            <span class="tag tag-meta">${escapeHtml(metaTagText)}</span>
           </div>
 
           <h3 class="card-title" data-copy-title="${escapeHtml(it.title)}" title="タップでタイトルをコピー">
@@ -414,14 +437,12 @@
               <span class="metric-value highlight">${fmtYen(it.median_price)}</span>
             </div>
             <div class="metric-box">
-              <span class="metric-label">1冊単価 / 販売数(30日)</span>
-              <span class="metric-value">${fmtYen(it.price_per_vol)} / ${escapeHtml(it.sales_count)}件</span>
+              <span class="metric-label">1冊単価 / 販売数(${escapeHtml(periodLabel)})</span>
+              <span class="metric-value">${escapeHtml(unitPriceText)} / ${escapeHtml(it.sales_count)}件</span>
             </div>
             <div class="metric-box">
               <span class="metric-label">220円仕入利益 / 132円</span>
-              <span class="metric-value ${p220Class}">
-                ${fmtSignedYen(it.profit_at_220)} <small class="${p132Class}">(${fmtSignedYen(it.profit_at_132)})</small>
-              </span>
+              ${profitHtml}
             </div>
             <div class="metric-box">
               <span class="metric-label">売却スピード</span>
@@ -580,9 +601,13 @@
     }
     const headers = ["タイトル", "ジャンル", "総巻数", "想定配送サイズ", "ステータス", "メルカリ想定売価", "相場根拠・仕入れ注意点"];
     const lines = [headers.join(",")];
+    const periodText = state.daysWindow > 0 ? `直近${state.daysWindow}日` : "全期間";
     for (const it of target) {
-      const note = `[${it.label}] 直近30日:${it.sales_count}件 / 単価:${it.price_per_vol}円 / 220円利益:${it.profit_at_220 ?? "-"}円`;
-      const row = [it.title, it.genre, it.total_volumes, it.shipping_size, "未計算", it.median_price, note]
+      const isVolUnknown = !it.total_volumes || it.total_volumes <= 0 || Boolean(it.needs_volume_check);
+      const unitStr = isVolUnknown || it.price_per_vol === null ? "要巻数確認" : `${it.price_per_vol}円`;
+      const note = `[${it.label}] ${periodText}:${it.sales_count}件 / 単価:${unitStr} / 220円利益:${it.profit_at_220 ?? "-"}円`;
+      const statusStr = isVolUnknown ? "要巻数確認" : "未計算";
+      const row = [it.title, it.genre, it.total_volumes, it.shipping_size, statusStr, it.median_price, note]
         .map((v) => `"${String(v).replace(/"/g, '""')}"`);
       lines.push(row.join(","));
     }

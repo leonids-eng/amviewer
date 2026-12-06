@@ -266,6 +266,12 @@ body {
   color: var(--warning);
 }
 
+.tag-warn {
+  background: var(--warning-subtle);
+  color: var(--warning);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+}
+
 .tag-label {
   background: var(--badge-label-bg);
   color: var(--badge-label-text);
@@ -323,6 +329,10 @@ body {
 
 .metric-value.negative {
   color: var(--danger);
+}
+
+.metric-value.muted {
+  color: var(--text-muted);
 }
 
 .card-actions {
