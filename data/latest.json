@@ -1,26 +1,46 @@
 {
-  "generated_at": "2026-12-06 15:48",
+  "generated_at": "2026-12-07 11:49",
   "days_window": 90,
-  "count": 105,
+  "count": 88,
   "items": [
     {
       "priority_reason": "220円仕入黒字",
-      "title": "AKIRA アキラ 大友克洋",
+      "title": "AKIRA アキラ 大友克洋 [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 6,
-      "shipping_size": "ゆうパケットポスト",
-      "shipping_fee": 215,
+      "shipping_size": "60サイズ",
+      "shipping_fee": 750,
       "sales_count": 2,
       "median_price": 39777,
       "price_per_vol": 6629.5,
       "min_days": 15,
       "avg_days": 15.5,
-      "profit_at_132": 34792,
-      "profit_at_220": 34264,
+      "profit_at_132": 34257,
+      "profit_at_220": 33729,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": false,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "【全巻初版】AKIRA アキラ 全巻セット 大友克洋 全6巻 【美品】",
+          "price": 73999,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m96134969446?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-09-30",
+          "days_to_sell": 16,
+          "total_volumes": 6
+        },
+        {
+          "title": "AKIRA アキラ 全6巻完結セット 大友克洋【5巻・6巻初版】",
+          "price": 5555,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m27374397174?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-12-04",
+          "days_to_sell": 15,
+          "total_volumes": 6
+        }
+      ]
     },
     {
       "priority_reason": "220円仕入黒字",
@@ -28,21 +48,41 @@
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 7,
-      "shipping_size": "ゆうパケットポスト",
-      "shipping_fee": 215,
+      "shipping_size": "60サイズ",
+      "shipping_fee": 750,
       "sales_count": 2,
       "median_price": 3980,
       "price_per_vol": 568.6,
       "min_days": 7,
       "avg_days": 11.5,
-      "profit_at_132": 2443,
-      "profit_at_220": 1827,
+      "profit_at_132": 1908,
+      "profit_at_220": 1292,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": false,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "あさきゆめみし 全7巻セット 大和和紀 講談社漫画文庫　全巻",
+          "price": 3980,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m81044946643?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-11-20",
+          "days_to_sell": 7,
+          "total_volumes": 7
+        },
+        {
+          "title": "あさきゆめみし 大和和紀 講談社漫画文庫 全7巻完結セット",
+          "price": 3980,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m10007425058?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-11-17",
+          "days_to_sell": 16,
+          "total_volumes": 7
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
+      "priority_reason": "220円仕入黒字・⚠️単発",
       "title": "➁■ ■『マカロニほうれん荘』 +『マカロニ2』■鴨川つばめ■秋田書店",
       "genre": "コミック",
       "label": "コミック少巻数",
@@ -58,30 +98,54 @@
       "profit_at_220": 15941,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "➁■全10巻■『マカロニほうれん荘』全9巻+『マカロニ2』■鴨川つばめ■秋田書店",
+          "price": 20990,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m15095473346?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-09-18",
+          "days_to_sell": 15,
+          "total_volumes": 10
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "日出処の天子 完全版 ほぼ帯付",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "日出処の天子 完全版 [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 7,
-      "shipping_size": "ゆうパケットポスト",
-      "shipping_fee": 215,
+      "shipping_size": "60サイズ",
+      "shipping_fee": 750,
       "sales_count": 1,
       "median_price": 16200,
       "price_per_vol": 2314.3,
       "min_days": 13,
       "avg_days": 13.0,
-      "profit_at_132": 13441,
-      "profit_at_220": 12825,
+      "profit_at_132": 12906,
+      "profit_at_220": 12290,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "【全巻初版・良品】日出処の天子 完全版 1〜7巻 全巻セット 完結 ほぼ帯付",
+          "price": 16200,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m19382164789?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-12-03",
+          "days_to_sell": 13,
+          "total_volumes": 7
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "HELLSING ヘルシング 平野耕太",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "HELLSING ヘルシング 平野耕太 [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 10,
@@ -96,106 +160,85 @@
       "profit_at_220": 11900,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "HELLSING ヘルシング 全10巻セット 平野耕太 【全巻初版】",
+          "price": 16500,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m39287858774?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-11-16",
+          "days_to_sell": 29,
+          "total_volumes": 10
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "藤子・F・不二雄大全集 エスパー魔美 月報付",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 5,
-      "shipping_size": "ゆうパケットポスト",
-      "shipping_fee": 215,
-      "sales_count": 1,
-      "median_price": 12999,
-      "price_per_vol": 2599.8,
-      "min_days": 693,
-      "avg_days": 693.0,
-      "profit_at_132": 10824,
-      "profit_at_220": 10384,
-      "is_high_turnover": false,
-      "is_profitable": true,
-      "needs_volume_check": false
-    },
-    {
-      "priority_reason": "220円仕入黒字",
-      "title": "きらたかし講談社プラチナ2",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "赤灯えれじい きらたかし講談社プラチナ2",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 8,
-      "shipping_size": "ゆうパケットポスト",
-      "shipping_fee": 215,
+      "shipping_size": "60サイズ",
+      "shipping_fee": 750,
       "sales_count": 1,
       "median_price": 12980,
       "price_per_vol": 1622.5,
       "min_days": 8,
       "avg_days": 8.0,
-      "profit_at_132": 10411,
-      "profit_at_220": 9707,
+      "profit_at_132": 9876,
+      "profit_at_220": 9172,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "漫画コミック【赤灯えれじい 1-8巻・全巻完結セット】きらたかし講談社プラチナ②",
+          "price": 12980,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m63063514720?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-11-04",
+          "days_to_sell": 8,
+          "total_volumes": 8
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "EAT-MAN COMPLETE EDITION",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 10,
-      "shipping_size": "60サイズ",
-      "shipping_fee": 750,
-      "sales_count": 1,
-      "median_price": 13500,
-      "price_per_vol": 1350.0,
-      "min_days": 89,
-      "avg_days": 89.0,
-      "profit_at_132": 10080,
-      "profit_at_220": 9200,
-      "is_high_turnover": false,
-      "is_profitable": true,
-      "needs_volume_check": false
-    },
-    {
-      "priority_reason": "220円仕入黒字",
+      "priority_reason": "220円仕入黒字・⚠️単発",
       "title": "ガンダム・インレ",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 6,
-      "shipping_size": "ゆうパケットポスト",
-      "shipping_fee": 215,
+      "shipping_size": "60サイズ",
+      "shipping_fee": 750,
       "sales_count": 1,
       "median_price": 11400,
       "price_per_vol": 1900.0,
       "min_days": 4,
       "avg_days": 4.0,
-      "profit_at_132": 9253,
-      "profit_at_220": 8725,
+      "profit_at_132": 8718,
+      "profit_at_220": 8190,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "ガンダム・インレ 全6巻完結セット",
+          "price": 11400,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m96201737939?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-10-13",
+          "days_to_sell": 4,
+          "total_volumes": 6
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "化粧箱付 火の鳥 手塚治虫WHOLE VOLUME SET",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 12,
-      "shipping_size": "60サイズ",
-      "shipping_fee": 750,
-      "sales_count": 1,
-      "median_price": 12000,
-      "price_per_vol": 1000.0,
-      "min_days": 8,
-      "avg_days": 8.0,
-      "profit_at_132": 8466,
-      "profit_at_220": 7410,
-      "is_high_turnover": false,
-      "is_profitable": true,
-      "needs_volume_check": false
-    },
-    {
-      "priority_reason": "220円仕入黒字",
-      "title": "ヘタリア ドラマCD 特装版",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "ヘタリア ドラマCD 特装版 [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 19,
@@ -210,29 +253,22 @@
       "profit_at_220": 6670,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "【初版多数】ヘタリア 全19巻 　ドラマCD 　 特装版",
+          "price": 13000,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m87110611351?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-10-23",
+          "days_to_sell": 13,
+          "total_volumes": 19
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "テイルズオブデスティニー 神の眼をめぐる野望",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 6,
-      "shipping_size": "ゆうパケットポスト",
-      "shipping_fee": 215,
-      "sales_count": 1,
-      "median_price": 9999,
-      "price_per_vol": 1666.5,
-      "min_days": 7,
-      "avg_days": 7.0,
-      "profit_at_132": 7992,
-      "profit_at_220": 7464,
-      "is_high_turnover": false,
-      "is_profitable": true,
-      "needs_volume_check": false
-    },
-    {
-      "priority_reason": "220円仕入黒字",
+      "priority_reason": "220円仕入黒字・⚠️単発",
       "title": "ハイキュー!! 関連本付き",
       "genre": "コミック",
       "label": "コミック少巻数",
@@ -248,30 +284,23 @@
       "profit_at_220": 3900,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "ハイキュー!! 全45巻セット 関連本付き",
+          "price": 16500,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m80063558313?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-10-07",
+          "days_to_sell": 7,
+          "total_volumes": 45
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "きらたかし★講談社プラチナ",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 8,
-      "shipping_size": "ゆうパケットポスト",
-      "shipping_fee": 215,
-      "sales_count": 1,
-      "median_price": 9980,
-      "price_per_vol": 1247.5,
-      "min_days": 27,
-      "avg_days": 27.0,
-      "profit_at_132": 7711,
-      "profit_at_220": 7007,
-      "is_high_turnover": false,
-      "is_profitable": true,
-      "needs_volume_check": false
-    },
-    {
-      "priority_reason": "220円仕入黒字",
-      "title": "セーラームーン 完全版 6冊 日焼けなし",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "セーラームーン 完全版 [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 10,
@@ -286,10 +315,53 @@
       "profit_at_220": 6590,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "【1巻初版】セーラームーン 完全版 全巻セット 全10巻 初版6冊 日焼けなし",
+          "price": 10600,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m97314461380?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-11-03",
+          "days_to_sell": 11,
+          "total_volumes": 10
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "テイルズオブデスティニー 神の眼をめぐる野望",
+      "genre": "コミック",
+      "label": "コミック少巻数",
+      "total_volumes": 6,
+      "shipping_size": "60サイズ",
+      "shipping_fee": 750,
+      "sales_count": 1,
+      "median_price": 9999,
+      "price_per_vol": 1666.5,
+      "min_days": 7,
+      "avg_days": 7.0,
+      "profit_at_132": 7457,
+      "profit_at_220": 6929,
+      "is_high_turnover": false,
+      "is_profitable": true,
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "テイルズオブデスティニー 神の眼をめぐる野望 全6巻 全巻セット",
+          "price": 9999,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m33935235233?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-12-03",
+          "days_to_sell": 7,
+          "total_volumes": 6
+        }
+      ]
+    },
+    {
+      "priority_reason": "220円仕入黒字・⚠️単発",
       "title": "連載 記念付録付き ゴールデンカムイ +ファンブック 野田サトル",
       "genre": "コミック",
       "label": "コミック少巻数",
@@ -305,11 +377,54 @@
       "profit_at_220": 4712,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "連載完結記念付録付き ゴールデンカムイ 全31巻+ファンブックセット 野田サトル",
+          "price": 13980,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m97394007187?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-09-18",
+          "days_to_sell": 16,
+          "total_volumes": 31
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "伊藤潤二傑作集 朝日新聞出版 ホラー",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "赤灯えれじい きらたかし★講談社プラチナ",
+      "genre": "コミック",
+      "label": "コミック少巻数",
+      "total_volumes": 8,
+      "shipping_size": "60サイズ",
+      "shipping_fee": 750,
+      "sales_count": 1,
+      "median_price": 9980,
+      "price_per_vol": 1247.5,
+      "min_days": 27,
+      "avg_days": 27.0,
+      "profit_at_132": 7176,
+      "profit_at_220": 6472,
+      "is_high_turnover": false,
+      "is_profitable": true,
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "漫画コミック【赤灯えれじい 1-8巻・全巻完結セット】きらたかし★講談社プラチナ",
+          "price": 9980,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m94584071089?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-10-21",
+          "days_to_sell": 27,
+          "total_volumes": 8
+        }
+      ]
+    },
+    {
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "伊藤潤二傑作集 朝日新聞出版 ホラー [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 11,
@@ -324,11 +439,23 @@
       "profit_at_220": 6010,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "【全巻帯付き】伊藤潤二傑作集 全11巻 完結セット 朝日新聞出版 ホラー漫画",
+          "price": 10200,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m21643428665?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-11-30",
+          "days_to_sell": 13,
+          "total_volumes": 11
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "​鬼滅の刃 おまけ付き 吾峠呼世晴",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "鬼滅の刃 おまけ付き 吾峠呼世晴 [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 23,
@@ -343,49 +470,54 @@
       "profit_at_220": 4890,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "​鬼滅の刃 全23巻 全巻セット【6〜23巻 初版帯付き】おまけ付き　吾峠呼世晴",
+          "price": 12000,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m90325870128?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-09-13",
+          "days_to_sell": 4,
+          "total_volumes": 23
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
+      "priority_reason": "220円仕入黒字・⚠️単発",
       "title": "はいからさんが通る +番外編= 大和和紀",
       "genre": "コミック",
       "label": "コミック少巻数",
-      "total_volumes": 7,
-      "shipping_size": "ゆうパケットポスト",
-      "shipping_fee": 215,
+      "total_volumes": 8,
+      "shipping_size": "60サイズ",
+      "shipping_fee": 750,
       "sales_count": 1,
       "median_price": 8888,
-      "price_per_vol": 1269.7,
+      "price_per_vol": 1111.0,
       "min_days": 11,
       "avg_days": 11.0,
-      "profit_at_132": 6860,
-      "profit_at_220": 6244,
+      "profit_at_132": 6193,
+      "profit_at_220": 5489,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "【美品】はいからさんが通る 全7巻+番外編=全8巻セット 大和和紀",
+          "price": 8888,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m28141871083?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-10-13",
+          "days_to_sell": 11,
+          "total_volumes": 8
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "■「 ギリシア神話」 ■ ■里中満智子■※ハードカバー",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 8,
-      "shipping_size": "ゆうパケットポスト",
-      "shipping_fee": 215,
-      "sales_count": 1,
-      "median_price": 8310,
-      "price_per_vol": 1038.8,
-      "min_days": 390,
-      "avg_days": 390.0,
-      "profit_at_132": 6208,
-      "profit_at_220": 5504,
-      "is_high_turnover": false,
-      "is_profitable": true,
-      "needs_volume_check": false
-    },
-    {
-      "priority_reason": "220円仕入黒字",
-      "title": "きまぐれオレンジロード愛蔵版 +新きまぐれオレンジロード",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "きまぐれオレンジロード愛蔵版 +新きまぐれオレンジロード [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 10,
@@ -400,10 +532,22 @@
       "profit_at_220": 5150,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "きまぐれオレンジロード愛蔵版 全10巻完結セット+新きまぐれオレンジロード",
+          "price": 9000,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m21440919244?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-10-04",
+          "days_to_sell": 13,
+          "total_volumes": 10
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
+      "priority_reason": "220円仕入黒字・⚠️単発",
       "title": "孤高の人 坂本眞一",
       "genre": "コミック",
       "label": "コミック中巻数",
@@ -419,49 +563,54 @@
       "profit_at_220": 4510,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "孤高の人 全17巻セット 坂本眞一",
+          "price": 10000,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m41940302514?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-09-24",
+          "days_to_sell": 18,
+          "total_volumes": 17
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "バビル2世 その名は101 260825-03",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "バビル2世 その名は101 [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
-      "total_volumes": 11,
+      "total_volumes": 16,
       "shipping_size": "60サイズ",
       "shipping_fee": 750,
       "sales_count": 1,
       "median_price": 8990,
-      "price_per_vol": 817.3,
+      "price_per_vol": 561.9,
       "min_days": 46,
       "avg_days": 46.0,
-      "profit_at_132": 5889,
-      "profit_at_220": 4921,
+      "profit_at_132": 5229,
+      "profit_at_220": 3821,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "【初版多数】バビル2世（全11巻）その名は101 （全5巻） 260825-03",
+          "price": 8990,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m30980419347?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-10-10",
+          "days_to_sell": 46,
+          "total_volumes": 16
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "水木しげる 昭和史 講談社",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 8,
-      "shipping_size": "ゆうパケットポスト",
-      "shipping_fee": 215,
-      "sales_count": 1,
-      "median_price": 7000,
-      "price_per_vol": 875.0,
-      "min_days": 4,
-      "avg_days": 4.0,
-      "profit_at_132": 5029,
-      "profit_at_220": 4325,
-      "is_high_turnover": false,
-      "is_profitable": true,
-      "needs_volume_check": false
-    },
-    {
-      "priority_reason": "220円仕入黒字",
-      "title": "コブラ 寺沢武一 ジャンプ",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "コブラ 寺沢武一 ジャンプ [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 18,
@@ -476,30 +625,23 @@
       "profit_at_220": 3390,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "【初版多数】コブラ 全18巻 完結セット 寺沢武一 ジャンプコミックス",
+          "price": 9000,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m24289306497?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-09-22",
+          "days_to_sell": 43,
+          "total_volumes": 18
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "14/上。「のたり松太郎1~ 27 /ビックコミクス」。",
-      "genre": "コミック",
-      "label": "コミック中巻数",
-      "total_volumes": 27,
-      "shipping_size": "80サイズ",
-      "shipping_fee": 850,
-      "sales_count": 1,
-      "median_price": 10380,
-      "price_per_vol": 384.4,
-      "min_days": 481,
-      "avg_days": 481.0,
-      "profit_at_132": 4928,
-      "profit_at_220": 2552,
-      "is_high_turnover": false,
-      "is_profitable": true,
-      "needs_volume_check": false
-    },
-    {
-      "priority_reason": "220円仕入黒字",
-      "title": "あり 美少女戦士セーラームーン 武内直子",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "美少女戦士セーラームーン 武内直子 [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 18,
@@ -514,11 +656,23 @@
       "profit_at_220": 3289,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "初版あり 美少女戦士セーラームーン 全18巻セット 武内直子",
+          "price": 8888,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m90329685801?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-12-02",
+          "days_to_sell": 5,
+          "total_volumes": 18
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "​ 楳図かずお シリーズこわい本 + 紅グモ サン",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "楳図かずお シリーズこわい本 + 紅グモ サン",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 12,
@@ -533,11 +687,23 @@
       "profit_at_220": 3810,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "​【希少】楳図かずお シリーズこわい本 全12巻 ＋ 紅グモ サンコミックス",
+          "price": 8000,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m55862167910?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-10-06",
+          "days_to_sell": 11,
+          "total_volumes": 12
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "私のことを憶えていますか 東村アキコ",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "私のことを憶えていますか 東村アキコ [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 14,
@@ -552,30 +718,85 @@
       "profit_at_220": 3369,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "【全巻初版】漫画私のことを憶えていますか1〜14巻全巻セット完結東村アキコ",
+          "price": 7999,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m86822047807?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-12-01",
+          "days_to_sell": 15,
+          "total_volumes": 14
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "その気にさせてmyマイ舞 山口譲司",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "水木しげる 昭和史 講談社 [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
-      "total_volumes": 9,
+      "total_volumes": 8,
       "shipping_size": "60サイズ",
       "shipping_fee": 750,
       "sales_count": 1,
-      "median_price": 6980,
-      "price_per_vol": 775.6,
-      "min_days": 224,
-      "avg_days": 224.0,
-      "profit_at_132": 4344,
-      "profit_at_220": 3552,
+      "median_price": 7000,
+      "price_per_vol": 875.0,
+      "min_days": 4,
+      "avg_days": 4.0,
+      "profit_at_132": 4494,
+      "profit_at_220": 3790,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "【全巻初版】水木しげる 昭和史 全8巻完結セット 講談社コミックス",
+          "price": 7000,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m80333018303?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-10-08",
+          "days_to_sell": 4,
+          "total_volumes": 8
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "ドラゴン桜2 三田紀房",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "東京喰種 14冊 東京喰種:re 16冊 計 [特装/プレミア]",
+      "genre": "コミック",
+      "label": "コミック少巻数",
+      "total_volumes": 30,
+      "shipping_size": "80サイズ",
+      "shipping_fee": 850,
+      "sales_count": 1,
+      "median_price": 10100,
+      "price_per_vol": 336.7,
+      "min_days": 50,
+      "avg_days": 50.0,
+      "profit_at_132": 4280,
+      "profit_at_220": 1640,
+      "is_high_turnover": false,
+      "is_profitable": true,
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "東京喰種 全巻 14冊 東京喰種:re 全巻 16冊 まとめ売り 計30冊 初版",
+          "price": 10100,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m85087058408?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-09-23",
+          "days_to_sell": 50,
+          "total_volumes": 30
+        }
+      ]
+    },
+    {
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "ドラゴン桜2 三田紀房 [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 17,
@@ -590,29 +811,22 @@
       "profit_at_220": 2710,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "【初版多数】ドラゴン桜2 全17巻セット 完結 三田紀房",
+          "price": 8000,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m92837055174?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-11-28",
+          "days_to_sell": 15,
+          "total_volumes": 17
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "雪人 YUKITO 大沢在昌 もんでんあきこ",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 5,
-      "shipping_size": "ゆうパケットポスト",
-      "shipping_fee": 215,
-      "sales_count": 1,
-      "median_price": 4999,
-      "price_per_vol": 999.8,
-      "min_days": 118,
-      "avg_days": 118.0,
-      "profit_at_132": 3624,
-      "profit_at_220": 3184,
-      "is_high_turnover": false,
-      "is_profitable": true,
-      "needs_volume_check": false
-    },
-    {
-      "priority_reason": "220円仕入黒字",
+      "priority_reason": "220円仕入黒字・⚠️単発",
       "title": "疾風伝説 特攻の拓 佐木飛朗斗 所十三 講談社",
       "genre": "コミック",
       "label": "コミック長編",
@@ -628,49 +842,23 @@
       "profit_at_220": 1220,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "疾風伝説 特攻の拓 全27巻セット 佐木飛朗斗 所十三 講談社コミックス",
+          "price": 8900,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m26053101189?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-11-08",
+          "days_to_sell": 8,
+          "total_volumes": 27
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "下ネタという概念が存在しない退屈な世界 妹さえいればいい54冊",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 12,
-      "shipping_size": "60サイズ",
-      "shipping_fee": 750,
-      "sales_count": 1,
-      "median_price": 6540,
-      "price_per_vol": 545.0,
-      "min_days": 6,
-      "avg_days": 6.0,
-      "profit_at_132": 3552,
-      "profit_at_220": 2496,
-      "is_high_turnover": false,
-      "is_profitable": true,
-      "needs_volume_check": false
-    },
-    {
-      "priority_reason": "220円仕入黒字",
-      "title": "堕蘼泥の星 9冊、新 堕蘼泥の星3冊 佐藤まさあき",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 12,
-      "shipping_size": "60サイズ",
-      "shipping_fee": 750,
-      "sales_count": 1,
-      "median_price": 6500,
-      "price_per_vol": 541.7,
-      "min_days": 323,
-      "avg_days": 323.0,
-      "profit_at_132": 3516,
-      "profit_at_220": 2460,
-      "is_high_turnover": false,
-      "is_profitable": true,
-      "needs_volume_check": false
-    },
-    {
-      "priority_reason": "220円仕入黒字",
-      "title": "家栽の人 魚戸おさむ 毛利甚八 まんが 家裁の人 家裁の人",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "家栽の人 魚戸おさむ 毛利甚八 まんが 文庫版 家裁の人 家裁の人",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 10,
@@ -685,11 +873,23 @@
       "profit_at_220": 2449,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "家栽の人　全10巻　魚戸おさむ　毛利甚八　まんが【文庫版】家裁の人　家裁の人",
+          "price": 5999,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m77708129718?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-11-01",
+          "days_to_sell": 32,
+          "total_volumes": 10
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "ヴィンランド・サガ",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "ヴィンランド・サガ 幸村誠",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 29,
@@ -704,48 +904,84 @@
       "profit_at_220": 690,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "ヴィンランド・サガ 全29巻セット 【幸村誠】",
+          "price": 8800,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m34325004149?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-10-21",
+          "days_to_sell": 9,
+          "total_volumes": 29
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "雪人 YUKITO 大沢在昌 もんでんあきこ [特装/プレミア]",
+      "genre": "コミック",
+      "label": "コミック少巻数",
+      "total_volumes": 5,
+      "shipping_size": "60サイズ",
+      "shipping_fee": 750,
+      "sales_count": 1,
+      "median_price": 4999,
+      "price_per_vol": 999.8,
+      "min_days": 118,
+      "avg_days": 118.0,
+      "profit_at_132": 3089,
+      "profit_at_220": 2649,
+      "is_high_turnover": false,
+      "is_profitable": true,
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "［全巻初版帯付き］雪人 YUKITO［全５巻セット］大沢在昌 もんでんあきこ",
+          "price": 4999,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m85858175879?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-10-22",
+          "days_to_sell": 118,
+          "total_volumes": 5
+        }
+      ]
+    },
+    {
+      "priority_reason": "220円仕入黒字・⚠️単発",
       "title": "「新・事件屋稼業」 +「真夜中のイヌ」昭和58",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 5,
-      "shipping_size": "ゆうパケットポスト",
-      "shipping_fee": 215,
+      "shipping_size": "60サイズ",
+      "shipping_fee": 750,
       "sales_count": 1,
       "median_price": 4540,
       "price_per_vol": 908.0,
       "min_days": 16,
       "avg_days": 16.0,
-      "profit_at_132": 3211,
-      "profit_at_220": 2771,
+      "profit_at_132": 2676,
+      "profit_at_220": 2236,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "「新・事件屋稼業」全５巻 ＋「真夜中のイヌ」昭和５８",
+          "price": 4540,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m18292047273?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-11-25",
+          "days_to_sell": 16,
+          "total_volumes": 5
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "あずみ AZUMI +雄飛 1巻 計",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 18,
-      "shipping_size": "60サイズ",
-      "shipping_fee": 750,
-      "sales_count": 1,
-      "median_price": 6500,
-      "price_per_vol": 361.1,
-      "min_days": 4,
-      "avg_days": 4.0,
-      "profit_at_132": 2724,
-      "profit_at_220": 1140,
-      "is_high_turnover": false,
-      "is_profitable": true,
-      "needs_volume_check": false
-    },
-    {
-      "priority_reason": "220円仕入黒字",
+      "priority_reason": "220円仕入黒字・⚠️単発",
       "title": "葬送のフリーレン",
       "genre": "コミック",
       "label": "コミック中巻数",
@@ -761,48 +997,22 @@
       "profit_at_220": 1350,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "葬送のフリーレン 全15巻 コミック",
+          "price": 6000,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m75608348740?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-11-25",
+          "days_to_sell": 4,
+          "total_volumes": 15
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "徳川おんな系図 とみ新蔵",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 6,
-      "shipping_size": "ゆうパケットポスト",
-      "shipping_fee": 215,
-      "sales_count": 1,
-      "median_price": 4000,
-      "price_per_vol": 666.7,
-      "min_days": 22,
-      "avg_days": 22.0,
-      "profit_at_132": 2593,
-      "profit_at_220": 2065,
-      "is_high_turnover": false,
-      "is_profitable": true,
-      "needs_volume_check": false
-    },
-    {
-      "priority_reason": "220円仕入黒字",
-      "title": "AKIRA アキラ 大友克洋 KCデラックス 大判 講談社",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 6,
-      "shipping_size": "ゆうパケットポスト",
-      "shipping_fee": 215,
-      "sales_count": 1,
-      "median_price": 4000,
-      "price_per_vol": 666.7,
-      "min_days": 9,
-      "avg_days": 9.0,
-      "profit_at_132": 2593,
-      "profit_at_220": 2065,
-      "is_high_turnover": false,
-      "is_profitable": true,
-      "needs_volume_check": false
-    },
-    {
-      "priority_reason": "220円仕入黒字",
+      "priority_reason": "220円仕入黒字・⚠️単発",
       "title": "疾風伝説 特攻の拓",
       "genre": "コミック",
       "label": "コミック少巻数",
@@ -818,29 +1028,84 @@
       "profit_at_220": 209,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "疾風伝説 特攻の拓 全巻セット 1〜27巻",
+          "price": 7777,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m59682650560?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-09-17",
+          "days_to_sell": 6,
+          "total_volumes": 27
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "当時物 モンモンモン ジャンプ つの丸 多数",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "火の鳥 角川文庫版 手塚治虫 角川書店",
       "genre": "コミック",
       "label": "コミック少巻数",
-      "total_volumes": 8,
-      "shipping_size": "ゆうパケットポスト",
-      "shipping_fee": 215,
+      "total_volumes": 13,
+      "shipping_size": "60サイズ",
+      "shipping_fee": 750,
       "sales_count": 1,
-      "median_price": 4200,
-      "price_per_vol": 525.0,
-      "min_days": 25,
-      "avg_days": 25.0,
-      "profit_at_132": 2509,
-      "profit_at_220": 1805,
+      "median_price": 5599,
+      "price_per_vol": 430.7,
+      "min_days": 30,
+      "avg_days": 30.0,
+      "profit_at_132": 2573,
+      "profit_at_220": 1429,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "火の鳥 角川文庫版 全巻セット［13巻］手塚治虫 角川書店",
+          "price": 5599,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m57943041094?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-09-14",
+          "days_to_sell": 30,
+          "total_volumes": 13
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "あずみ AZUMI +雄飛 1巻 計 [特装/プレミア]",
+      "genre": "コミック",
+      "label": "コミック少巻数",
+      "total_volumes": 19,
+      "shipping_size": "80サイズ",
+      "shipping_fee": 850,
+      "sales_count": 1,
+      "median_price": 6500,
+      "price_per_vol": 342.1,
+      "min_days": 4,
+      "avg_days": 4.0,
+      "profit_at_132": 2492,
+      "profit_at_220": 820,
+      "is_high_turnover": false,
+      "is_profitable": true,
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "【全巻初版】あずみ AZUMI 全18巻 完結＋雄飛 1巻 計19冊セット",
+          "price": 6500,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m74763496775?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-09-26",
+          "days_to_sell": 4,
+          "total_volumes": 19
+        }
+      ]
+    },
+    {
+      "priority_reason": "220円仕入黒字・⚠️単発",
       "title": "火の鳥 手塚治虫 角川",
       "genre": "コミック",
       "label": "コミック少巻数",
@@ -856,11 +1121,23 @@
       "profit_at_220": 1322,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "火の鳥 漫画 全13巻セット 手塚治虫 角川文庫 全巻 完結セット",
+          "price": 5480,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m14598666159?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-10-19",
+          "days_to_sell": 8,
+          "total_volumes": 13
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "NINKU 忍空 桐山光侍 ジャンプ 1巻",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "NINKU 忍空 桐山光侍 ジャンプ 1巻 [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 9,
@@ -875,30 +1152,23 @@
       "profit_at_220": 1572,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "NINKU 忍空 全9巻セット 全巻 桐山光侍 ジャンプコミックス 1巻初版",
+          "price": 4780,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m32506818057?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-11-21",
+          "days_to_sell": 4,
+          "total_volumes": 9
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "珍遊記 太郎とゆかいな仲間たち ほか 漫☆画太郎",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 8,
-      "shipping_size": "ゆうパケットポスト",
-      "shipping_fee": 215,
-      "sales_count": 1,
-      "median_price": 4000,
-      "price_per_vol": 500.0,
-      "min_days": 24,
-      "avg_days": 24.0,
-      "profit_at_132": 2329,
-      "profit_at_220": 1625,
-      "is_high_turnover": false,
-      "is_profitable": true,
-      "needs_volume_check": false
-    },
-    {
-      "priority_reason": "220円仕入黒字",
-      "title": "ゲゲゲの鬼太郎 水木しげる 少年マガジンKC 多数",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "ゲゲゲの鬼太郎 水木しげる 少年マガジンKC [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 17,
@@ -913,49 +1183,23 @@
       "profit_at_220": 820,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "ゲゲゲの鬼太郎 全17巻完結セット 水木しげる 少年マガジンKC 初版多数",
+          "price": 5900,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m81670921446?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-10-19",
+          "days_to_sell": 15,
+          "total_volumes": 17
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "夜画帳 全",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 7,
-      "shipping_size": "ゆうパケットポスト",
-      "shipping_fee": 215,
-      "sales_count": 1,
-      "median_price": 3800,
-      "price_per_vol": 542.9,
-      "min_days": 8,
-      "avg_days": 8.0,
-      "profit_at_132": 2281,
-      "profit_at_220": 1665,
-      "is_high_turnover": false,
-      "is_profitable": true,
-      "needs_volume_check": false
-    },
-    {
-      "priority_reason": "220円仕入黒字",
-      "title": "珍遊記 1 2 3 4 5 6 まとめ 大量",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 6,
-      "shipping_size": "ゆうパケットポスト",
-      "shipping_fee": 215,
-      "sales_count": 1,
-      "median_price": 3499,
-      "price_per_vol": 583.2,
-      "min_days": 6,
-      "avg_days": 6.0,
-      "profit_at_132": 2142,
-      "profit_at_220": 1614,
-      "is_high_turnover": false,
-      "is_profitable": true,
-      "needs_volume_check": false
-    },
-    {
-      "priority_reason": "220円仕入黒字",
-      "title": "金色のガッシュ!! 版 雷句誠",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "金色のガッシュ!! 文庫版 雷句誠",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 16,
@@ -970,10 +1214,22 @@
       "profit_at_220": 729,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "金色のガッシュ!! 文庫版 全16巻セット 雷句誠",
+          "price": 5555,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m25337015073?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-12-01",
+          "days_to_sell": 4,
+          "total_volumes": 16
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
+      "priority_reason": "220円仕入黒字・⚠️単発",
       "title": "柔道部物語 小林まこと ヤンマガKCスペシャル版",
       "genre": "コミック",
       "label": "コミック少巻数",
@@ -989,49 +1245,85 @@
       "profit_at_220": 1150,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "柔道部物語 全11巻 完結セット 小林まこと ヤンマガKCスペシャル版",
+          "price": 4800,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m81661345487?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-12-04",
+          "days_to_sell": 4,
+          "total_volumes": 11
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "よろしくメカドック 次原隆二 昭和レトロ",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 7,
-      "shipping_size": "ゆうパケットポスト",
-      "shipping_fee": 215,
-      "sales_count": 1,
-      "median_price": 3600,
-      "price_per_vol": 514.3,
-      "min_days": 4,
-      "avg_days": 4.0,
-      "profit_at_132": 2101,
-      "profit_at_220": 1485,
-      "is_high_turnover": false,
-      "is_profitable": true,
-      "needs_volume_check": false
-    },
-    {
-      "priority_reason": "220円仕入黒字",
-      "title": "新編 ゲゲゲの鬼太郎 水木しげる 少年マガジン",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "徳川おんな系図 とみ新蔵 [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 6,
-      "shipping_size": "ゆうパケットポスト",
-      "shipping_fee": 215,
+      "shipping_size": "60サイズ",
+      "shipping_fee": 750,
       "sales_count": 1,
-      "median_price": 3400,
-      "price_per_vol": 566.7,
-      "min_days": 34,
-      "avg_days": 34.0,
-      "profit_at_132": 2053,
-      "profit_at_220": 1525,
+      "median_price": 4000,
+      "price_per_vol": 666.7,
+      "min_days": 22,
+      "avg_days": 22.0,
+      "profit_at_132": 2058,
+      "profit_at_220": 1530,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "徳川おんな系図 全6巻セット とみ新蔵 【全巻初版】",
+          "price": 4000,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m91378701682?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-10-31",
+          "days_to_sell": 22,
+          "total_volumes": 6
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "ちびまる子ちゃん 集英社 版",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "AKIRA アキラ 大友克洋 KCデラックス 大判 講談社",
+      "genre": "コミック",
+      "label": "コミック少巻数",
+      "total_volumes": 6,
+      "shipping_size": "60サイズ",
+      "shipping_fee": 750,
+      "sales_count": 1,
+      "median_price": 4000,
+      "price_per_vol": 666.7,
+      "min_days": 9,
+      "avg_days": 9.0,
+      "profit_at_132": 2058,
+      "profit_at_220": 1530,
+      "is_high_turnover": false,
+      "is_profitable": true,
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "AKIRA アキラ 全巻セット 全6巻 大友克洋 KCデラックス 大判 講談社",
+          "price": 4000,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m47691933219?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-09-25",
+          "days_to_sell": 9,
+          "total_volumes": 6
+        }
+      ]
+    },
+    {
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "ちびまる子ちゃん 集英社文庫版",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 9,
@@ -1046,49 +1338,147 @@
       "profit_at_220": 1230,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "【全巻ポストカード付】ちびまる子ちゃん 集英社文庫版 全9巻セット 完結",
+          "price": 4400,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m18219641947?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-11-02",
+          "days_to_sell": 12,
+          "total_volumes": 9
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "寄生獣 岩明均 +寄生獣リバーシ 太田モアレ",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "ころんでポックル いがらしゆみこ KCなかよし",
       "genre": "コミック",
       "label": "コミック少巻数",
-      "total_volumes": 10,
-      "shipping_size": "60サイズ",
-      "shipping_fee": 750,
-      "sales_count": 1,
-      "median_price": 4500,
-      "price_per_vol": 450.0,
-      "min_days": 7,
-      "avg_days": 7.0,
-      "profit_at_132": 1980,
-      "profit_at_220": 1100,
-      "is_high_turnover": false,
-      "is_profitable": true,
-      "needs_volume_check": false
-    },
-    {
-      "priority_reason": "220円仕入黒字",
-      "title": "路傍のフジイ",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 7,
+      "total_volumes": 3,
       "shipping_size": "ゆうパケットポスト",
       "shipping_fee": 215,
       "sales_count": 1,
-      "median_price": 3399,
-      "price_per_vol": 485.6,
-      "min_days": 3,
-      "avg_days": 3.0,
-      "profit_at_132": 1920,
-      "profit_at_220": 1304,
+      "median_price": 2888,
+      "price_per_vol": 962.7,
+      "min_days": 16,
+      "avg_days": 16.0,
+      "profit_at_132": 1988,
+      "profit_at_220": 1724,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "ころんでポックル 全3巻セット　いがらしゆみこ KCなかよし",
+          "price": 2888,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m57143984212?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-12-05",
+          "days_to_sell": 16,
+          "total_volumes": 3
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "BASARA バサラ 版 田村由美 小学館",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "当時物 モンモンモン ジャンプ つの丸 [特装/プレミア]",
+      "genre": "コミック",
+      "label": "コミック少巻数",
+      "total_volumes": 8,
+      "shipping_size": "60サイズ",
+      "shipping_fee": 750,
+      "sales_count": 1,
+      "median_price": 4200,
+      "price_per_vol": 525.0,
+      "min_days": 25,
+      "avg_days": 25.0,
+      "profit_at_132": 1974,
+      "profit_at_220": 1270,
+      "is_high_turnover": false,
+      "is_profitable": true,
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "当時物 モンモンモン 全8巻完結セット ジャンプコミックス つの丸 初版多数",
+          "price": 4200,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m53731012826?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-12-01",
+          "days_to_sell": 25,
+          "total_volumes": 8
+        }
+      ]
+    },
+    {
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "珍遊記 太郎とゆかいな仲間たち ほか 漫☆画太郎 [特装/プレミア]",
+      "genre": "コミック",
+      "label": "コミック少巻数",
+      "total_volumes": 8,
+      "shipping_size": "60サイズ",
+      "shipping_fee": 750,
+      "sales_count": 1,
+      "median_price": 4000,
+      "price_per_vol": 500.0,
+      "min_days": 24,
+      "avg_days": 24.0,
+      "profit_at_132": 1794,
+      "profit_at_220": 1090,
+      "is_high_turnover": false,
+      "is_profitable": true,
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "【完結・初版多数】珍遊記 太郎とゆかいな仲間たち ほか 全8巻セット 漫☆画太郎",
+          "price": 4000,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m36621969226?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-09-09",
+          "days_to_sell": 24,
+          "total_volumes": 8
+        }
+      ]
+    },
+    {
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "夜画帳",
+      "genre": "コミック",
+      "label": "コミック少巻数",
+      "total_volumes": 7,
+      "shipping_size": "60サイズ",
+      "shipping_fee": 750,
+      "sales_count": 1,
+      "median_price": 3800,
+      "price_per_vol": 542.9,
+      "min_days": 8,
+      "avg_days": 8.0,
+      "profit_at_132": 1746,
+      "profit_at_220": 1130,
+      "is_high_turnover": false,
+      "is_profitable": true,
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "夜画帳　全1〜7巻 全巻セット",
+          "price": 3800,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m73753273439?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-11-17",
+          "days_to_sell": 8,
+          "total_volumes": 7
+        }
+      ]
+    },
+    {
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "BASARA バサラ 文庫版 田村由美 小学館",
       "genre": "コミック",
       "label": "コミック中巻数",
       "total_volumes": 16,
@@ -1103,11 +1493,23 @@
       "profit_at_220": 230,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "BASARA バサラ 文庫版 全16巻 全巻セット 田村由美 小学館文庫",
+          "price": 5000,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m31195860448?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-10-27",
+          "days_to_sell": 23,
+          "total_volumes": 16
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "狼と香辛料 7冊 支倉凍砂",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "狼と香辛料 支倉凍砂 [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 16,
@@ -1122,30 +1524,85 @@
       "profit_at_220": 212,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "狼と香辛料 漫画 全16巻セット 完結 初版7冊 帯付き 支倉凍砂",
+          "price": 4980,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m43487784620?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-12-02",
+          "days_to_sell": 14,
+          "total_volumes": 16
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "Popo様専用 大和和紀 あさきゆめみし デラックス ワイド版",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "珍遊記 1 2 3 4 5 6 まとめ 大量",
+      "genre": "コミック",
+      "label": "コミック少巻数",
+      "total_volumes": 6,
+      "shipping_size": "60サイズ",
+      "shipping_fee": 750,
+      "sales_count": 1,
+      "median_price": 3499,
+      "price_per_vol": 583.2,
+      "min_days": 6,
+      "avg_days": 6.0,
+      "profit_at_132": 1607,
+      "profit_at_220": 1079,
+      "is_high_turnover": false,
+      "is_profitable": true,
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "全6巻セット 珍遊記 全巻 セット 1 2 3 4 5 6 完結 まとめ 大量",
+          "price": 3499,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m62186864064?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-10-19",
+          "days_to_sell": 6,
+          "total_volumes": 6
+        }
+      ]
+    },
+    {
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "よろしくメカドック 次原隆二 昭和レトロ",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 7,
-      "shipping_size": "ゆうパケットポスト",
-      "shipping_fee": 215,
+      "shipping_size": "60サイズ",
+      "shipping_fee": 750,
       "sales_count": 1,
-      "median_price": 3000,
-      "price_per_vol": 428.6,
-      "min_days": 15,
-      "avg_days": 15.0,
-      "profit_at_132": 1561,
-      "profit_at_220": 945,
+      "median_price": 3600,
+      "price_per_vol": 514.3,
+      "min_days": 4,
+      "avg_days": 4.0,
+      "profit_at_132": 1566,
+      "profit_at_220": 950,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "よろしくメカドック　全７巻セット【完結】 次原隆二　昭和レトロ",
+          "price": 3600,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m17282672633?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-09-13",
+          "days_to_sell": 4,
+          "total_volumes": 7
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "お〜い!竜馬 新装版 10冊 小山ゆう 武田鉄矢",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "お〜い!竜馬 新装版 小山ゆう 武田鉄矢 [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 12,
@@ -1160,29 +1617,84 @@
       "profit_at_220": 462,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "お〜い！竜馬 新装版 全12巻セット 初版10冊 小山ゆう 武田鉄矢",
+          "price": 4280,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m96608563093?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-10-16",
+          "days_to_sell": 30,
+          "total_volumes": 12
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "き様 作者/小野玄暉「ひまてん!」",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "新編 ゲゲゲの鬼太郎 水木しげる 少年マガジン [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
-      "total_volumes": 11,
+      "total_volumes": 6,
       "shipping_size": "60サイズ",
       "shipping_fee": 750,
       "sales_count": 1,
-      "median_price": 3900,
-      "price_per_vol": 354.5,
-      "min_days": 20,
-      "avg_days": 20.0,
-      "profit_at_132": 1308,
-      "profit_at_220": 340,
+      "median_price": 3400,
+      "price_per_vol": 566.7,
+      "min_days": 34,
+      "avg_days": 34.0,
+      "profit_at_132": 1518,
+      "profit_at_220": 990,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "【全巻初版】新編 ゲゲゲの鬼太郎 全6巻完結セット 水木しげる 少年マガジン",
+          "price": 3400,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m41376062154?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-11-07",
+          "days_to_sell": 34,
+          "total_volumes": 6
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "路傍のフジイ",
+      "genre": "コミック",
+      "label": "コミック少巻数",
+      "total_volumes": 7,
+      "shipping_size": "60サイズ",
+      "shipping_fee": 750,
+      "sales_count": 1,
+      "median_price": 3399,
+      "price_per_vol": 485.6,
+      "min_days": 3,
+      "avg_days": 3.0,
+      "profit_at_132": 1385,
+      "profit_at_220": 769,
+      "is_high_turnover": false,
+      "is_profitable": true,
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "【最終７巻込み】　路傍のフジイ全巻セット(１〜７巻.完結)",
+          "price": 3399,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m35245023547?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-10-03",
+          "days_to_sell": 3,
+          "total_volumes": 7
+        }
+      ]
+    },
+    {
+      "priority_reason": "220円仕入黒字・⚠️単発",
       "title": "半熟忍法帳 新山たかし",
       "genre": "コミック",
       "label": "コミック少巻数",
@@ -1198,11 +1710,23 @@
       "profit_at_220": 420,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "半熟忍法帳　全９巻　完結　新山たかし　コミック　漫画　マンガ",
+          "price": 3500,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m13670594349?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-11-06",
+          "days_to_sell": 5,
+          "total_volumes": 9
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
-      "title": "彼氏彼女の事情 版 津田雅美",
+      "priority_reason": "220円仕入黒字・⚠️単発",
+      "title": "彼氏彼女の事情 文庫版 津田雅美 [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 10,
@@ -1217,10 +1741,22 @@
       "profit_at_220": 200,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "全巻初版　彼氏彼女の事情 文庫版 全10巻 津田雅美　完結セット",
+          "price": 3500,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m46242733018?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-12-04",
+          "days_to_sell": 41,
+          "total_volumes": 10
+        }
+      ]
     },
     {
-      "priority_reason": "220円仕入黒字",
+      "priority_reason": "220円仕入黒字・⚠️単発",
       "title": "のらくろ 田河水泡",
       "genre": "コミック",
       "label": "コミック少巻数",
@@ -1236,67 +1772,84 @@
       "profit_at_220": 200,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "のらくろ 全10巻セット 田河水泡",
+          "price": 3500,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m60635609860?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-10-27",
+          "days_to_sell": 5,
+          "total_volumes": 10
+        }
+      ]
     },
     {
-      "priority_reason": "132円仕入黒字",
-      "title": "超絶 家庭教師ヒットマンREBORN! 天野明",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 42,
-      "shipping_size": "100サイズ",
-      "shipping_fee": 1050,
-      "sales_count": 2,
-      "median_price": 8550,
-      "price_per_vol": 203.6,
-      "min_days": 5,
-      "avg_days": 12.0,
-      "profit_at_132": 1101,
-      "profit_at_220": -2595,
-      "is_high_turnover": false,
-      "is_profitable": true,
-      "needs_volume_check": false
-    },
-    {
-      "priority_reason": "132円仕入黒字",
+      "priority_reason": "132円仕入黒字・⚠️単発",
       "title": "宮下英樹「センゴク」全シリーズ+桶狭間・関ヶ原・三十年戦争 フルコンプ",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 85,
-      "shipping_size": "100サイズ",
-      "shipping_fee": 1050,
+      "shipping_size": "140サイズ",
+      "shipping_fee": 1450,
       "sales_count": 1,
       "median_price": 21900,
       "price_per_vol": 257.6,
       "min_days": 4,
       "avg_days": 4.0,
-      "profit_at_132": 7440,
-      "profit_at_220": -40,
+      "profit_at_132": 7040,
+      "profit_at_220": -440,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "宮下英樹「センゴク」全シリーズ＋桶狭間・関ヶ原・三十年戦争 全85冊フルコンプ",
+          "price": 21900,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m70243797490?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-10-27",
+          "days_to_sell": 4,
+          "total_volumes": 85
+        }
+      ]
     },
     {
-      "priority_reason": "132円仕入黒字",
-      "title": "ジョジョの奇妙な冒険 +ストーンオーシャン",
+      "priority_reason": "132円仕入黒字・⚠️単発",
+      "title": "島耕作 121冊 課長 部長 取締役ヤング等",
       "genre": "コミック",
       "label": "コミック少巻数",
-      "total_volumes": 63,
-      "shipping_size": "100サイズ",
-      "shipping_fee": 1050,
+      "total_volumes": 121,
+      "shipping_size": "140サイズ",
+      "shipping_fee": 1450,
       "sales_count": 1,
-      "median_price": 13700,
-      "price_per_vol": 217.5,
-      "min_days": 9,
-      "avg_days": 9.0,
-      "profit_at_132": 2964,
-      "profit_at_220": -2580,
+      "median_price": 26000,
+      "price_per_vol": 214.9,
+      "min_days": 159,
+      "avg_days": 159.0,
+      "profit_at_132": 5978,
+      "profit_at_220": -4670,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "島耕作　全巻セット　121冊　課長 部長 取締役ヤング等　美品",
+          "price": 26000,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m39990167720?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-09-09",
+          "days_to_sell": 159,
+          "total_volumes": 121
+        }
+      ]
     },
     {
-      "priority_reason": "132円仕入黒字",
+      "priority_reason": "132円仕入黒字・⚠️単発",
       "title": "銀河英雄伝説 青年",
       "genre": "コミック",
       "label": "コミック少巻数",
@@ -1312,11 +1865,54 @@
       "profit_at_220": -650,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "■ 銀河英雄伝説 1-35巻 全巻セット 完結 青年漫画",
+          "price": 9000,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m73030500920?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-10-25",
+          "days_to_sell": 4,
+          "total_volumes": 35
+        }
+      ]
     },
     {
-      "priority_reason": "132円仕入黒字",
-      "title": "クリーニング済み 呪術廻戦0~30巻+0.5巻 フル",
+      "priority_reason": "132円仕入黒字・⚠️単発",
+      "title": "ハイキュー!! +33.5巻・排球極 古舘春一 計37冊",
+      "genre": "コミック",
+      "label": "コミック中巻数",
+      "total_volumes": 37,
+      "shipping_size": "100サイズ",
+      "shipping_fee": 1050,
+      "sales_count": 1,
+      "median_price": 8990,
+      "price_per_vol": 243.0,
+      "min_days": 8,
+      "avg_days": 8.0,
+      "profit_at_132": 2157,
+      "profit_at_220": -1099,
+      "is_high_turnover": false,
+      "is_profitable": true,
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "ハイキュー!! 1〜45巻 まとめ売り＋33.5巻・排球極 古舘春一 計37冊",
+          "price": 8990,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m95933666861?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-10-19",
+          "days_to_sell": 8,
+          "total_volumes": 37
+        }
+      ]
+    },
+    {
+      "priority_reason": "132円仕入黒字・⚠️単発",
+      "title": "呪術廻戦0~30巻+0.5巻 フル",
       "genre": "コミック",
       "label": "コミック長編",
       "total_volumes": 32,
@@ -1331,10 +1927,22 @@
       "profit_at_220": -890,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "美品　クリーニング済み　呪術廻戦0～30巻+0.5巻　全32巻フルセット",
+          "price": 8000,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m64951003416?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-12-01",
+          "days_to_sell": 52,
+          "total_volumes": 32
+        }
+      ]
     },
     {
-      "priority_reason": "132円仕入黒字",
+      "priority_reason": "132円仕入黒字・⚠️単発",
       "title": "手塚治虫 名作集 +1巻",
       "genre": "コミック",
       "label": "コミック中巻数",
@@ -1350,11 +1958,23 @@
       "profit_at_220": -520,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "【全巻セット】手塚治虫 名作集 文庫 全21巻+1巻セット",
+          "price": 5500,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m20786118503?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-11-13",
+          "days_to_sell": 13,
+          "total_volumes": 21
+        }
+      ]
     },
     {
-      "priority_reason": "132円仕入黒字",
-      "title": "君に届け 初回特典付き3冊あり",
+      "priority_reason": "132円仕入黒字・⚠️単発",
+      "title": "君に届け 初回特典付き3冊あり [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 30,
@@ -1369,10 +1989,22 @@
       "profit_at_220": -1421,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "君に届け 全30巻 完結 全巻セット 初回特典付き3冊あり",
+          "price": 6699,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m89874056430?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-10-04",
+          "days_to_sell": 8,
+          "total_volumes": 30
+        }
+      ]
     },
     {
-      "priority_reason": "132円仕入黒字",
+      "priority_reason": "132円仕入黒字・⚠️単発",
       "title": "からかい上手の高木さん",
       "genre": "コミック",
       "label": "コミック少巻数",
@@ -1388,10 +2020,22 @@
       "profit_at_220": -570,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "からかい上手の高木さん 全20巻 全巻セット 完結",
+          "price": 5200,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m63341129348?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-11-21",
+          "days_to_sell": 10,
+          "total_volumes": 20
+        }
+      ]
     },
     {
-      "priority_reason": "132円仕入黒字",
+      "priority_reason": "132円仕入黒字・⚠️単発",
       "title": "アイシールド21 + 関連本 稲垣理一郎/村田雄介",
       "genre": "コミック",
       "label": "コミック少巻数",
@@ -1407,11 +2051,54 @@
       "profit_at_220": -2091,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "アイシールド21 全37巻完結+ 関連本2冊セット　稲垣理一郎/村田雄介",
+          "price": 7888,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m79624452152?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-11-15",
+          "days_to_sell": 40,
+          "total_volumes": 37
+        }
+      ]
     },
     {
-      "priority_reason": "132円仕入黒字",
-      "title": "いちご100% 河下水希",
+      "priority_reason": "132円仕入黒字・⚠️単発",
+      "title": "カイジ シリーズ 黙示録 破戒録 堕天録",
+      "genre": "コミック",
+      "label": "コミック少巻数",
+      "total_volumes": 68,
+      "shipping_size": "120サイズ",
+      "shipping_fee": 1200,
+      "sales_count": 1,
+      "median_price": 12600,
+      "price_per_vol": 185.3,
+      "min_days": 19,
+      "avg_days": 19.0,
+      "profit_at_132": 1164,
+      "profit_at_220": -4820,
+      "is_high_turnover": false,
+      "is_profitable": true,
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "【計68冊】カイジ シリーズ まとめ売り 全巻セット 黙示録 破戒録 堕天録",
+          "price": 12600,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m15287401170?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-10-06",
+          "days_to_sell": 19,
+          "total_volumes": 68
+        }
+      ]
+    },
+    {
+      "priority_reason": "132円仕入黒字・⚠️単発",
+      "title": "いちご100% 河下水希 [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 19,
@@ -1426,30 +2113,23 @@
       "profit_at_220": -530,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "美品 いちご100% 帯付き 全巻 全巻セット 全19巻 河下水希 送料無料",
+          "price": 5000,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m37395931573?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-10-24",
+          "days_to_sell": 10,
+          "total_volumes": 19
+        }
+      ]
     },
     {
-      "priority_reason": "132円仕入黒字",
-      "title": "ハイキュー!! +33.5巻・排球極 古舘春一 計37冊",
-      "genre": "コミック",
-      "label": "コミック中巻数",
-      "total_volumes": 45,
-      "shipping_size": "100サイズ",
-      "shipping_fee": 1050,
-      "sales_count": 1,
-      "median_price": 8990,
-      "price_per_vol": 199.8,
-      "min_days": 8,
-      "avg_days": 8.0,
-      "profit_at_132": 1101,
-      "profit_at_220": -2859,
-      "is_high_turnover": false,
-      "is_profitable": true,
-      "needs_volume_check": false
-    },
-    {
-      "priority_reason": "132円仕入黒字",
-      "title": "幽遊白書 ・冨樫義博 あり",
+      "priority_reason": "132円仕入黒字・⚠️単発",
+      "title": "幽遊白書 ・冨樫義博 [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 19,
@@ -1464,30 +2144,85 @@
       "profit_at_220": -710,
       "is_high_turnover": false,
       "is_profitable": true,
-      "needs_volume_check": false
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "【全巻セット】幽遊白書1〜19巻(全巻セット)・冨樫義博　初版あり",
+          "price": 4800,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m43479053205?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-10-06",
+          "days_to_sell": 80,
+          "total_volumes": 19
+        }
+      ]
     },
     {
-      "priority_reason": "要巻数確認",
-      "title": "島耕作 121冊 課長 部長 取締役ヤング等",
+      "priority_reason": "132円仕入黒字・⚠️単発",
+      "title": "寄生獣 岩明均 +寄生獣リバーシ 太田モアレ [特装/プレミア]",
+      "genre": "コミック",
+      "label": "コミック少巻数",
+      "total_volumes": 18,
+      "shipping_size": "60サイズ",
+      "shipping_fee": 750,
+      "sales_count": 1,
+      "median_price": 4500,
+      "price_per_vol": 250.0,
+      "min_days": 7,
+      "avg_days": 7.0,
+      "profit_at_132": 924,
+      "profit_at_220": -660,
+      "is_high_turnover": false,
+      "is_profitable": true,
+      "needs_volume_check": false,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "寄生獣(新装版) 岩明均 全10巻＋寄生獣リバーシ 太田モアレ 全8巻 セット",
+          "price": 4500,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m84552202035?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-11-22",
+          "days_to_sell": 7,
+          "total_volumes": 18
+        }
+      ]
+    },
+    {
+      "priority_reason": "要巻数確認・⚠️単発",
+      "title": "三田紀房4作品 ドラゴン桜1,2・エンゼルバンク・銀のアンカー・他",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 0,
       "shipping_size": "要巻数確認",
       "shipping_fee": 0,
       "sales_count": 1,
-      "median_price": 26000,
+      "median_price": 17199,
       "price_per_vol": null,
-      "min_days": 159,
-      "avg_days": 159.0,
+      "min_days": 10,
+      "avg_days": 10.0,
       "profit_at_132": null,
       "profit_at_220": null,
       "is_high_turnover": false,
       "is_profitable": false,
-      "needs_volume_check": true
+      "needs_volume_check": true,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "【三田紀房４作品全巻セット】ドラゴン桜1,2・エンゼルバンク・銀のアンカー・他",
+          "price": 17199,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m84020327822?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-12-07",
+          "days_to_sell": 10,
+          "total_volumes": null
+        }
+      ]
     },
     {
-      "priority_reason": "要巻数確認",
-      "title": "キャンディ♡キャンディ 黒文字版 いがらしゆみこ",
+      "priority_reason": "要巻数確認・⚠️単発",
+      "title": "キャンディ♡キャンディ 黒文字版 いがらしゆみこ [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 0,
@@ -1502,49 +2237,23 @@
       "profit_at_220": null,
       "is_high_turnover": false,
       "is_profitable": false,
-      "needs_volume_check": true
+      "needs_volume_check": true,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "【貴重】キャンディ♡キャンディ全巻 黒文字版 【初版あり】いがらしゆみこ",
+          "price": 16800,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m80327897822?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-09-18",
+          "days_to_sell": 2,
+          "total_volumes": null
+        }
+      ]
     },
     {
-      "priority_reason": "要巻数確認",
-      "title": "カイジ シリーズ 黙示録 破戒録 堕天録",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 0,
-      "shipping_size": "要巻数確認",
-      "shipping_fee": 0,
-      "sales_count": 1,
-      "median_price": 12600,
-      "price_per_vol": null,
-      "min_days": 19,
-      "avg_days": 19.0,
-      "profit_at_132": null,
-      "profit_at_220": null,
-      "is_high_turnover": false,
-      "is_profitable": false,
-      "needs_volume_check": true
-    },
-    {
-      "priority_reason": "要巻数確認",
-      "title": "東京喰種 14冊 東京喰種:re 16冊 計30冊",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 0,
-      "shipping_size": "要巻数確認",
-      "shipping_fee": 0,
-      "sales_count": 1,
-      "median_price": 10100,
-      "price_per_vol": null,
-      "min_days": 50,
-      "avg_days": 50.0,
-      "profit_at_132": null,
-      "profit_at_220": null,
-      "is_high_turnover": false,
-      "is_profitable": false,
-      "needs_volume_check": true
-    },
-    {
-      "priority_reason": "要巻数確認",
-      "title": "超絶 家庭教師ヒットマン リボーン エルドライブ",
+      "priority_reason": "要巻数確認・⚠️単発",
+      "title": "家庭教師ヒットマン リボーン エルドライブ [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 0,
@@ -1559,10 +2268,22 @@
       "profit_at_220": null,
       "is_high_turnover": false,
       "is_profitable": false,
-      "needs_volume_check": true
+      "needs_volume_check": true,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "超絶美品 初版 帯付き 家庭教師ヒットマン リボーン エルドライブ 全巻",
+          "price": 9100,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m22867150921?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-09-27",
+          "days_to_sell": 17,
+          "total_volumes": null
+        }
+      ]
     },
     {
-      "priority_reason": "要巻数確認",
+      "priority_reason": "要巻数確認・⚠️単発",
       "title": "ロトの紋章",
       "genre": "コミック",
       "label": "コミック少巻数",
@@ -1578,10 +2299,22 @@
       "profit_at_220": null,
       "is_high_turnover": false,
       "is_profitable": false,
-      "needs_volume_check": true
+      "needs_volume_check": true,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "【週末セール】ロトの紋章 全巻セット",
+          "price": 8800,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m36574192571?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-11-30",
+          "days_to_sell": 5,
+          "total_volumes": null
+        }
+      ]
     },
     {
-      "priority_reason": "要巻数確認",
+      "priority_reason": "要巻数確認・⚠️単発",
       "title": "キャンディキャンディ",
       "genre": "コミック",
       "label": "コミック少巻数",
@@ -1597,10 +2330,22 @@
       "profit_at_220": null,
       "is_high_turnover": false,
       "is_profitable": false,
-      "needs_volume_check": true
+      "needs_volume_check": true,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "キャンディキャンディ　全巻セット",
+          "price": 8700,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m24321918330?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-12-05",
+          "days_to_sell": 5,
+          "total_volumes": null
+        }
+      ]
     },
     {
-      "priority_reason": "要巻数確認",
+      "priority_reason": "要巻数確認・⚠️単発",
       "title": "Re:ゼロから始める異世界生活 第1章~第4章・氷結の絆",
       "genre": "コミック",
       "label": "コミック少巻数",
@@ -1616,11 +2361,23 @@
       "profit_at_220": null,
       "is_high_turnover": false,
       "is_profitable": false,
-      "needs_volume_check": true
+      "needs_volume_check": true,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "Re:ゼロから始める異世界生活 第1章～第4章・氷結の絆 まとめ売り",
+          "price": 8550,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m89530395879?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-11-27",
+          "days_to_sell": 9,
+          "total_volumes": null
+        }
+      ]
     },
     {
-      "priority_reason": "要巻数確認",
-      "title": "超絶 東京グール 東京喰種 re 綺麗 実写映画化",
+      "priority_reason": "要巻数確認・⚠️単発",
+      "title": "東京グール 東京喰種 re 実写映画化 [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 0,
@@ -1635,10 +2392,22 @@
       "profit_at_220": null,
       "is_high_turnover": false,
       "is_profitable": false,
-      "needs_volume_check": true
+      "needs_volume_check": true,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "超絶美品 初版 東京グール 東京喰種 re 全巻 全巻セット 綺麗 実写映画化",
+          "price": 8000,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m77126030370?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-09-14",
+          "days_to_sell": 11,
+          "total_volumes": null
+        }
+      ]
     },
     {
-      "priority_reason": "要巻数確認",
+      "priority_reason": "要巻数確認・⚠️単発",
       "title": "ジョジョの奇妙な冒険 第3部 JOJONIUM 8〜17巻",
       "genre": "コミック",
       "label": "コミック中巻数",
@@ -1654,10 +2423,22 @@
       "profit_at_220": null,
       "is_high_turnover": false,
       "is_profitable": false,
-      "needs_volume_check": true
+      "needs_volume_check": true,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "ジョジョの奇妙な冒険 第3部セット JOJONIUM 8〜17巻",
+          "price": 7800,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m14429062205?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-09-27",
+          "days_to_sell": 7,
+          "total_volumes": null
+        }
+      ]
     },
     {
-      "priority_reason": "要巻数確認",
+      "priority_reason": "要巻数確認・⚠️単発",
       "title": "青鬼 青鬼シリーズ 青鬼調査クラブシリーズ",
       "genre": "コミック",
       "label": "コミック中巻数",
@@ -1673,48 +2454,22 @@
       "profit_at_220": null,
       "is_high_turnover": false,
       "is_profitable": false,
-      "needs_volume_check": true
+      "needs_volume_check": true,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "青鬼 全巻セット　青鬼シリーズ　青鬼調査クラブシリーズ",
+          "price": 7500,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m94347400051?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-10-30",
+          "days_to_sell": 101,
+          "total_volumes": null
+        }
+      ]
     },
     {
-      "priority_reason": "要巻数確認",
-      "title": "けち様専用",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 0,
-      "shipping_size": "要巻数確認",
-      "shipping_fee": 0,
-      "sales_count": 1,
-      "median_price": 7000,
-      "price_per_vol": null,
-      "min_days": 318,
-      "avg_days": 318.0,
-      "profit_at_132": null,
-      "profit_at_220": null,
-      "is_high_turnover": false,
-      "is_profitable": false,
-      "needs_volume_check": true
-    },
-    {
-      "priority_reason": "要巻数確認",
-      "title": "バレエ・ダンス 名作",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 0,
-      "shipping_size": "要巻数確認",
-      "shipping_fee": 0,
-      "sales_count": 1,
-      "median_price": 6800,
-      "price_per_vol": null,
-      "min_days": 16,
-      "avg_days": 16.0,
-      "profit_at_132": null,
-      "profit_at_220": null,
-      "is_high_turnover": false,
-      "is_profitable": false,
-      "needs_volume_check": true
-    },
-    {
-      "priority_reason": "要巻数確認",
+      "priority_reason": "要巻数確認・⚠️単発",
       "title": "ケロロ軍曹 19〜29・33巻",
       "genre": "コミック",
       "label": "コミック長編",
@@ -1730,11 +2485,23 @@
       "profit_at_220": null,
       "is_high_turnover": false,
       "is_profitable": false,
-      "needs_volume_check": true
+      "needs_volume_check": true,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "ケロロ軍曹 19〜29・33巻",
+          "price": 6780,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m78849631099?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-09-23",
+          "days_to_sell": 50,
+          "total_volumes": null
+        }
+      ]
     },
     {
-      "priority_reason": "要巻数確認",
-      "title": "ヒカルの碁 版",
+      "priority_reason": "要巻数確認・⚠️単発",
+      "title": "ヒカルの碁 文庫版",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 0,
@@ -1749,29 +2516,22 @@
       "profit_at_220": null,
       "is_high_turnover": false,
       "is_profitable": false,
-      "needs_volume_check": true
+      "needs_volume_check": true,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "ヒカルの碁 文庫版 全巻",
+          "price": 6500,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m55842761823?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-11-07",
+          "days_to_sell": 7,
+          "total_volumes": null
+        }
+      ]
     },
     {
-      "priority_reason": "要巻数確認",
-      "title": "値下げ 昭和の懐かしい少年・少女 ・レトロ本などの大ボリューム",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 0,
-      "shipping_size": "要巻数確認",
-      "shipping_fee": 0,
-      "sales_count": 1,
-      "median_price": 6000,
-      "price_per_vol": null,
-      "min_days": 59,
-      "avg_days": 59.0,
-      "profit_at_132": null,
-      "profit_at_220": null,
-      "is_high_turnover": false,
-      "is_profitable": false,
-      "needs_volume_check": true
-    },
-    {
-      "priority_reason": "要巻数確認",
+      "priority_reason": "要巻数確認・⚠️単発",
       "title": "あしたのジョー ちばてつや",
       "genre": "コミック",
       "label": "コミック中巻数",
@@ -1787,30 +2547,23 @@
       "profit_at_220": null,
       "is_high_turnover": false,
       "is_profitable": false,
-      "needs_volume_check": true
+      "needs_volume_check": true,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "あしたのジョー　全巻　ちばてつや",
+          "price": 5800,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m64064326798?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-11-19",
+          "days_to_sell": 5,
+          "total_volumes": null
+        }
+      ]
     },
     {
-      "priority_reason": "要巻数確認",
-      "title": "火の鳥 角川 版 手塚治虫 角川書店",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 0,
-      "shipping_size": "要巻数確認",
-      "shipping_fee": 0,
-      "sales_count": 1,
-      "median_price": 5599,
-      "price_per_vol": null,
-      "min_days": 30,
-      "avg_days": 30.0,
-      "profit_at_132": null,
-      "profit_at_220": null,
-      "is_high_turnover": false,
-      "is_profitable": false,
-      "needs_volume_check": true
-    },
-    {
-      "priority_reason": "要巻数確認",
-      "title": "ごくせん +番外編+ 編",
+      "priority_reason": "要巻数確認・⚠️単発",
+      "title": "ごくせん +番外編+完結編",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 0,
@@ -1825,30 +2578,23 @@
       "profit_at_220": null,
       "is_high_turnover": false,
       "is_profitable": false,
-      "needs_volume_check": true
+      "needs_volume_check": true,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "ごくせん全巻セット＋番外編＋完結編",
+          "price": 4930,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m75011480678?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-11-15",
+          "days_to_sell": 29,
+          "total_volumes": null
+        }
+      ]
     },
     {
-      "priority_reason": "要巻数確認",
-      "title": "この商品は閲覧できません",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 0,
-      "shipping_size": "要巻数確認",
-      "shipping_fee": 0,
-      "sales_count": 1,
-      "median_price": 4700,
-      "price_per_vol": null,
-      "min_days": 10,
-      "avg_days": 10.0,
-      "profit_at_132": null,
-      "profit_at_220": null,
-      "is_high_turnover": false,
-      "is_profitable": false,
-      "needs_volume_check": true
-    },
-    {
-      "priority_reason": "要巻数確認",
-      "title": "エースをねらえ! -18巻 山本鈴美香 昭和レトロ",
+      "priority_reason": "要巻数確認・⚠️単発",
+      "title": "エースをねらえ! -18巻 山本鈴美香 昭和レトロ [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 0,
@@ -1863,29 +2609,22 @@
       "profit_at_220": null,
       "is_high_turnover": false,
       "is_profitable": false,
-      "needs_volume_check": true
+      "needs_volume_check": true,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "【初版7冊・当時物】エースをねらえ！ 全巻-18巻セット 山本鈴美香 昭和レトロ",
+          "price": 4480,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m79695043746?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-10-22",
+          "days_to_sell": 20,
+          "total_volumes": null
+        }
+      ]
     },
     {
-      "priority_reason": "要巻数確認",
-      "title": "『ハリスの旋風』",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 0,
-      "shipping_size": "要巻数確認",
-      "shipping_fee": 0,
-      "sales_count": 1,
-      "median_price": 4444,
-      "price_per_vol": null,
-      "min_days": 791,
-      "avg_days": 791.0,
-      "profit_at_132": null,
-      "profit_at_220": null,
-      "is_high_turnover": false,
-      "is_profitable": false,
-      "needs_volume_check": true
-    },
-    {
-      "priority_reason": "要巻数確認",
+      "priority_reason": "要巻数確認・⚠️単発",
       "title": "チ。―地球の運動について―",
       "genre": "コミック",
       "label": "コミック少巻数",
@@ -1901,49 +2640,23 @@
       "profit_at_220": null,
       "is_high_turnover": false,
       "is_profitable": false,
-      "needs_volume_check": true
+      "needs_volume_check": true,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "チ。―地球の運動について― 全巻セット",
+          "price": 4200,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m55475410881?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-09-25",
+          "days_to_sell": 4,
+          "total_volumes": null
+        }
+      ]
     },
     {
-      "priority_reason": "要巻数確認",
-      "title": "るろうに剣心 完全版 22巻 +関連本5冊・小冊子付き 多数",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 0,
-      "shipping_size": "要巻数確認",
-      "shipping_fee": 0,
-      "sales_count": 1,
-      "median_price": 3999,
-      "price_per_vol": null,
-      "min_days": 14,
-      "avg_days": 14.0,
-      "profit_at_132": null,
-      "profit_at_220": null,
-      "is_high_turnover": false,
-      "is_profitable": false,
-      "needs_volume_check": true
-    },
-    {
-      "priority_reason": "要巻数確認",
-      "title": "新井英樹『SUGAR シュガー』『RIN リン』全8+4巻",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 0,
-      "shipping_size": "要巻数確認",
-      "shipping_fee": 0,
-      "sales_count": 1,
-      "median_price": 3600,
-      "price_per_vol": null,
-      "min_days": 74,
-      "avg_days": 74.0,
-      "profit_at_132": null,
-      "profit_at_220": null,
-      "is_high_turnover": false,
-      "is_profitable": false,
-      "needs_volume_check": true
-    },
-    {
-      "priority_reason": "要巻数確認",
-      "title": "版 ブッダ 手塚治虫",
+      "priority_reason": "要巻数確認・⚠️単発",
+      "title": "文庫版 ブッダ 手塚治虫",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 0,
@@ -1958,30 +2671,23 @@
       "profit_at_220": null,
       "is_high_turnover": false,
       "is_profitable": false,
-      "needs_volume_check": true
+      "needs_volume_check": true,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "文庫版 ブッダ　全巻セット 手塚治虫",
+          "price": 3300,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m32629775847?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-11-05",
+          "days_to_sell": 18,
+          "total_volumes": null
+        }
+      ]
     },
     {
-      "priority_reason": "要巻数確認",
-      "title": "メルカリ市限定値下げ中大量少女 117冊 特典ファイル付き",
-      "genre": "コミック",
-      "label": "コミック少巻数",
-      "total_volumes": 0,
-      "shipping_size": "要巻数確認",
-      "shipping_fee": 0,
-      "sales_count": 1,
-      "median_price": 3000,
-      "price_per_vol": null,
-      "min_days": 4,
-      "avg_days": 4.0,
-      "profit_at_132": null,
-      "profit_at_220": null,
-      "is_high_turnover": false,
-      "is_profitable": false,
-      "needs_volume_check": true
-    },
-    {
-      "priority_reason": "要巻数確認",
-      "title": "漫☆画太郎「珍遊記 太郎とゆかいな仲間たち」",
+      "priority_reason": "要巻数確認・⚠️単発",
+      "title": "漫☆画太郎「珍遊記 太郎とゆかいな仲間たち」 [特装/プレミア]",
       "genre": "コミック",
       "label": "コミック少巻数",
       "total_volumes": 0,
@@ -1996,7 +2702,50 @@
       "profit_at_220": null,
       "is_high_turnover": false,
       "is_profitable": false,
-      "needs_volume_check": true
+      "needs_volume_check": true,
+      "is_single_sale": true,
+      "is_special_edition": true,
+      "raw_items": [
+        {
+          "title": "【全巻初版】漫☆画太郎「珍遊記 太郎とゆかいな仲間たち」全巻セット",
+          "price": 3000,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m62059767889?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-11-26",
+          "days_to_sell": 5,
+          "total_volumes": null
+        }
+      ]
+    },
+    {
+      "priority_reason": "要巻数確認・⚠️単発",
+      "title": "がきデカ ギャグ 山上たつひこ",
+      "genre": "コミック",
+      "label": "コミック中巻数",
+      "total_volumes": 0,
+      "shipping_size": "要巻数確認",
+      "shipping_fee": 0,
+      "sales_count": 1,
+      "median_price": 3000,
+      "price_per_vol": null,
+      "min_days": 118,
+      "avg_days": 118.0,
+      "profit_at_132": null,
+      "profit_at_220": null,
+      "is_high_turnover": false,
+      "is_profitable": false,
+      "needs_volume_check": true,
+      "is_single_sale": true,
+      "is_special_edition": false,
+      "raw_items": [
+        {
+          "title": "がきデカ ギャグ漫画　山上たつひこ",
+          "price": 3000,
+          "url": "https://linkout.aucfan.com/?to=https://jp.mercari.com/item/m74968543360?afid=aucfan001&aftag=pc_search1_item",
+          "sold_date": "2026-09-08",
+          "days_to_sell": 118,
+          "total_volumes": null
+        }
+      ]
     }
   ]
 }
