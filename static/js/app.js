@@ -19,6 +19,7 @@
     sort: "median_price_desc",
     hiddenKeys: new Set(loadJsonArray(STORAGE_HIDDEN_KEY)),
     starredKeys: new Set(loadJsonArray(STORAGE_STARRED_KEY)),
+    expandedKeys: new Set(),
   };
 
   const els = {
@@ -65,6 +66,12 @@
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;")
       .replace(/'/g, "&#39;");
+  }
+
+  function sanitizeUrl(url) {
+    const s = String(url ?? "").trim();
+    if (/^https?:\/\//i.test(s)) return s;
+    return "";
   }
 
   function showToast(msg) {
@@ -200,6 +207,9 @@
         is_high_turnover: reason.includes("高回転") || (salesCount >= 2 && avgDays !== null && avgDays <= 7),
         is_profitable: profit132 !== null && profit132 > 0,
         needs_volume_check: needsVolumeCheck,
+        is_single_sale: salesCount === 1 || reason.includes("単発"),
+        is_special_edition: title.includes("[特装/プレミア]"),
+        raw_items: [],
       };
     }).filter((it) => it.title !== "");
   }
@@ -303,7 +313,7 @@
       if (state.priorityFilter === "highprice" && !(it.median_price >= 5000)) return false;
 
       if (q) {
-        const hay = `${it.title} ${it.label} ${it.genre} ${it.shipping_size}`.toLowerCase();
+        const hay = `${it.title} ${it.label} ${it.genre} ${it.shipping_size} ${it.priority_reason || ""}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -399,8 +409,12 @@
       const k = itemKey(it);
       const isStarred = state.starredKeys.has(k);
       const isHidden = state.hiddenKeys.has(k);
+      const isExpanded = state.expandedKeys.has(k);
       const isVolUnknown = !it.total_volumes || it.total_volumes <= 0 || Boolean(it.needs_volume_check);
-      const mercariUrl = `https://jp.mercari.com/search?keyword=${encodeURIComponent(it.title + " 全巻")}&status=sold_out%7Ctrading`;
+      const isSingleSale = Boolean(it.is_single_sale) || it.sales_count === 1 || String(it.priority_reason || "").includes("単発");
+      const isSpecialEdition = Boolean(it.is_special_edition) || String(it.title || "").includes("[特装/プレミア]");
+      const searchTitle = String(it.title || "").replace(/\s*\[特装\/プレミア\]\s*/g, "").trim();
+      const mercariUrl = `https://jp.mercari.com/search?keyword=${encodeURIComponent(searchTitle + " 全巻")}&status=sold_out%7Ctrading`;
       const daysText = it.min_days !== null && it.avg_days !== null
         ? `最短${it.min_days}日 / 平均${it.avg_days}日`
         : "日数不明";
@@ -417,12 +431,39 @@
         : `<span class="metric-value ${p220Class}">
                 ${fmtSignedYen(it.profit_at_220)} <small class="${p132Class}">(${fmtSignedYen(it.profit_at_132)})</small>
               </span>`;
+      const rawItems = Array.isArray(it.raw_items) ? it.raw_items : [];
+      const rawCount = rawItems.length;
+      const rawRowsHtml = rawItems.map((ri) => {
+        const safeUrl = sanitizeUrl(ri.url);
+        const metaBits = [];
+        if (ri.sold_date) metaBits.push(escapeHtml(ri.sold_date));
+        if (ri.days_to_sell !== null && ri.days_to_sell !== undefined && ri.days_to_sell !== "") {
+          metaBits.push(`${escapeHtml(ri.days_to_sell)}日`);
+        }
+        const metaHtml = metaBits.length
+          ? `<span class="raw-item-meta">${metaBits.join(" / ")}</span>`
+          : "";
+        const titleHtml = safeUrl
+          ? `<a class="raw-item-title" href="${escapeHtml(safeUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(ri.title)}</a>`
+          : `<span class="raw-item-title">${escapeHtml(ri.title)}</span>`;
+        return `
+          <li class="raw-item-row">
+            <div class="raw-item-main">
+              ${titleHtml}
+              ${metaHtml}
+            </div>
+            <span class="raw-item-price">${fmtYen(ri.price)}</span>
+          </li>
+        `;
+      }).join("");
 
       return `
         <article class="item-card ${isStarred ? "is-starred" : ""}" data-key="${escapeHtml(k)}">
           <div class="card-badges">
             ${isVolUnknown ? `<span class="tag tag-warn">⚠️ 要巻数確認</span>` : (it.profit_at_220 > 0 ? `<span class="tag tag-profit">220円黒字</span>` : (it.is_profitable ? `<span class="tag tag-profit">132円黒字</span>` : ""))}
             ${it.is_high_turnover ? `<span class="tag tag-turnover">🔥 高回転</span>` : ""}
+            ${isSingleSale ? `<span class="tag tag-single">⚠️単発</span>` : ""}
+            ${isSpecialEdition ? `<span class="tag tag-premium">✨ 特装/プレミア</span>` : ""}
             <span class="tag tag-label">${escapeHtml(it.label)}</span>
             <span class="tag tag-meta">${escapeHtml(metaTagText)}</span>
           </div>
@@ -448,6 +489,24 @@
               <span class="metric-label">売却スピード</span>
               <span class="metric-value">${escapeHtml(daysText)}</span>
             </div>
+          </div>
+
+          <div class="raw-items-section">
+            <button
+              type="button"
+              class="raw-toggle-btn ${isExpanded ? "is-open" : ""}"
+              data-action="toggle-raw"
+              aria-expanded="${isExpanded ? "true" : "false"}"
+              ${rawCount === 0 ? "disabled" : ""}
+            >
+              <span>📋 元データ明細（${rawCount}件）</span>
+              <span class="raw-toggle-chevron">${isExpanded ? "▲" : "▼"}</span>
+            </button>
+            ${rawCount > 0 ? `
+              <div class="raw-items-panel" ${isExpanded ? "" : "hidden"}>
+                <ul class="raw-items-list">${rawRowsHtml}</ul>
+              </div>
+            ` : ""}
           </div>
 
           <div class="card-actions">
@@ -520,6 +579,24 @@
     const card = actionBtn.closest(".item-card");
     const key = card?.dataset.key;
     if (!key) return;
+
+    if (actionBtn.dataset.action === "toggle-raw") {
+      const section = actionBtn.closest(".raw-items-section");
+      const panel = section?.querySelector(".raw-items-panel");
+      const chevron = actionBtn.querySelector(".raw-toggle-chevron");
+      if (!panel) return;
+      const willOpen = panel.hidden;
+      panel.hidden = !willOpen;
+      actionBtn.classList.toggle("is-open", willOpen);
+      actionBtn.setAttribute("aria-expanded", willOpen ? "true" : "false");
+      if (chevron) chevron.textContent = willOpen ? "▲" : "▼";
+      if (willOpen) {
+        state.expandedKeys.add(key);
+      } else {
+        state.expandedKeys.delete(key);
+      }
+      return;
+    }
 
     if (actionBtn.dataset.action === "star") {
       if (state.starredKeys.has(key)) {
